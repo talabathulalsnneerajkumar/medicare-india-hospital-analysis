@@ -38,7 +38,7 @@ An interactive Power BI dashboard analysing hospital admissions, department perf
 2. Used SQL to retrieve the required rows and columns for analysis.
 3. Transformed and modelled the data in Power Query and Power BI.
 4. Built DAX measures, KPI cards and slicers for department, insurance type and admission type.
-5. Created interactive dashboard pages for department performance, revenue and insurance, quality of care, and hospital insights.
+5. Created interactive dashboard pages for hospital overview, department performance, revenue and insurance, quality of care, and hospital insights.
 
 ## KPIs developed
 
@@ -69,17 +69,20 @@ An interactive Power BI dashboard analysing hospital admissions, department perf
 ### Main Page
 ![Main Page](dashboard/01-main-page.png)
 
+### Hospital Overview
+![Hospital Overview](dashboard/02-hospital-overview.png)
+
 ### Department Performance
-![Department Performance](dashboard/02-department-performance.png)
+![Department Performance](dashboard/03-department-performance.png)
 
 ### Revenue & Insurance
-![Revenue and Insurance](dashboard/03-revenue-and-insurance.png)
+![Revenue and Insurance](dashboard/04-revenue-and-insurance.png)
 
 ### Quality of Care
-![Quality of Care](dashboard/04-quality-of-care.png)
+![Quality of Care](dashboard/05-quality-of-care.png)
 
 ### Hospital Insights
-![Hospital Insights](dashboard/05-hospital-insights.png)
+![Hospital Insights](dashboard/06-hospital-insights.png)
 
 ## Repository structure
 

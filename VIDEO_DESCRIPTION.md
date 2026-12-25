@@ -10,7 +10,7 @@ I am excited to share my Power BI project, **MediCare India — Hospital Operati
 
 In this project, I analysed **22,000 hospital admission records** from **8,217 unique patients**. I cleaned the data in Excel, used SQL to retrieve the required data, transformed and modelled it with Power Query, and built interactive dashboards in Power BI using DAX measures and slicers.
 
-The dashboard covers department performance, revenue and insurance, quality of care, and hospital insights.
+The dashboard covers hospital overview, department performance, revenue and insurance, quality of care, and hospital insights.
 
 ### Key insights
 
